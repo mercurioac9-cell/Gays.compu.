@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro Oficial</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#111,#1a1a2e,#16213e);
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    background:rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 40px rgba(255,255,255,0.1);
+    width:90%;
+    max-width:500px;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:16px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background:linear-gradient(45deg,#ff00cc,#3333ff);
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#resultado{
+    margin-top:25px;
+    font-size:18px;
+    opacity:0;
+    transition:1s;
+    line-height:1.6;
+}
+
+.aparecer{
+    opacity:1 !important;
+}
+
+strong{
+    color:#ffd700;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🔍 MINISTERIO DEL INTERIOR DE ASUNTOS ICONICOS</h1>
+    <p>Sistema Oficial de Detección de Estilo Legendario</p>
+
+    <button onclick="detectar()">Iniciar Escaneo</button>
+
+    <div id="resultado"></div>
+</div>
+
+<script>
+function detectar(){
+    const resultado = document.getElementById("resultado");
+
+    resultado.innerHTML = "Escaneando nivel de estilo... ⏳";
+    resultado.classList.add("aparecer");
+
+    setTimeout(()=>{
+        resultado.innerHTML = `
+        <br>✨ RESULTADO OFICIAL ✨<br><br>
+        <strong>Nombre:</strong> Flavio Funtes, (Sujeto demasiado GAY) <br>
+        <strong>Nivel de brillo:</strong> 1000/10 🏳️‍🌈<br>
+        <strong>Categoría:</strong> Patrimonio cultural de los GAYS<br>
+        <strong>Estado civil:</strong> Casado oficialmente con KUNNO 🖊️<br><br>
+        <strong>Advertencia🚨:</strong> Mirarlo o tocarlo directamente puede causar sobredosis de homosexualidad🚷
+        `;
+    },2000);
+}
+</script>
+
+</body>
+</html>
